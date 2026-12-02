@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://arabcitylabs.com/sitemap.xml
+Sitemap: https://arabcitylab.com/sitemap.xml

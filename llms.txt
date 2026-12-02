@@ -17,5 +17,5 @@ Areas of work (forthcoming):
 Topics: Arab cities, urban research, urban data, maps, cartography, spatial analysis, population data, built environment, urbanism, architecture, landscape, water and environment in the Arab world (MENA).
 
 ## Links
-- [Website](https://arabcitylabs.com/)
-- Contact: info@arabcitylabs.com
+- [Website](https://arabcitylab.com/)
+- Contact: info@arabcitylab.com
