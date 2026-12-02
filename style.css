@@ -168,7 +168,9 @@ summary:focus-visible { outline: none; }
 }
 
 /* Fields of study (collapsible, like the Forthcoming rows) */
-.about, .fields { margin-top: calc(-1 * clamp(56px, 9vw, 104px)); }
+.fields { margin-top: calc(-1 * clamp(56px, 9vw, 104px)); }
+.about { margin-top: calc(-1 * clamp(24px, 4vw, 48px)); }
+.about details { border-top: 1px solid var(--rule); }
 .fields-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -194,8 +196,8 @@ summary:focus-visible { outline: none; }
   line-height: 28px;
   color: #3a3a3a;
 }
-.about-grid p { margin: 0 0 12px; max-width: 34em; }
-.about-grid [lang="ar"] p { font-size: 17px; }
+.about-grid p { margin: 0; max-width: 34em; }
+.about-grid p[lang="ar"] { font-size: 17px; justify-self: end; text-align: right; }
 .about-grid a, .credit a { color: var(--black); text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 3px; }
 .about-grid a:hover, .credit a:hover { color: var(--blue); }
 
@@ -207,5 +209,5 @@ summary:focus-visible { outline: none; }
 
 @media (max-width: 760px) {
   .about-grid { grid-template-columns: 1fr; row-gap: 12px; padding-right: 0; }
-  .about-grid [lang="ar"] { order: -1; }
+  .about-grid p[lang="ar"] { order: -1; }
 }
