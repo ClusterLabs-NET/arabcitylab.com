@@ -45,24 +45,34 @@ body {
 /* Logo */
 .logo { display: block; width: clamp(180px, 22vw, 260px); height: auto; }
 
-/* Bilingual introduction */
+/* Bilingual introduction: headings share one row, paragraphs another,
+   so Arabic and English text start on the same line */
 .intro {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: clamp(32px, 6vw, 96px);
+  grid-template-rows: auto auto;
+  column-gap: clamp(32px, 6vw, 96px);
+  row-gap: 20px;
+}
+
+.intro .col {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
 }
 
 .intro h1 {
-  margin: 0 0 18px;
+  margin: 0;
   font-size: clamp(28px, 3.2vw, 40px);
   font-weight: 500;
-  line-height: 1.15;
+  line-height: 1.2;
+  align-self: end;
 }
 
-.col-ar h1 { font-weight: 600; line-height: 1.5; }
+.col-ar h1 { font-weight: 600; line-height: 1.35; }
 
-.intro p { margin: 0; max-width: 32em; color: #3a3a3a; }
-.col-ar p { line-height: 1.9; font-size: 17px; }
+.intro p { margin: 0; max-width: 32em; color: #3a3a3a; font-size: 17px; line-height: 30px; }
+.col-ar p { font-size: 18px; line-height: 30px; }
 
 /* Forthcoming sections */
 .label-row {
@@ -146,7 +156,8 @@ summary:focus-visible { outline: none; }
 
 /* Mobile: Arabic first, then English */
 @media (max-width: 760px) {
-  .intro { grid-template-columns: 1fr; }
+  .intro { grid-template-columns: 1fr; grid-template-rows: none; row-gap: 40px; }
+  .intro .col { display: flex; flex-direction: column; gap: 16px; grid-row: auto; }
   .col-ar { order: -1; }
   .desc { flex-direction: column; gap: 6px; padding-right: 0; }
   .desc [lang="ar"] { text-align: right; }
