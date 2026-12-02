@@ -166,3 +166,20 @@ summary:focus-visible { outline: none; }
 @media (prefers-reduced-motion: reduce) {
   .chev { transition: none; }
 }
+
+/* Fields of study (collapsible, like the Forthcoming rows) */
+.fields { margin-top: calc(-1 * clamp(56px, 9vw, 104px)); }
+.fields-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: clamp(32px, 6vw, 96px);
+  padding: 0 28px 24px 40px;
+}
+.tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; font-size: 14px; line-height: 26px; color: #5a5a5a; }
+.tags li:not(:last-child)::after { content: "·"; margin: 0 8px; color: var(--grey); }
+.tags-ar { font-size: 15px; }
+
+@media (max-width: 760px) {
+  .fields-grid { grid-template-columns: 1fr; row-gap: 20px; padding-right: 0; }
+  .tags-ar { order: -1; }
+}
