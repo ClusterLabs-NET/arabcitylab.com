@@ -1,21 +1,64 @@
 # Arab City Lab — مختبر المدينة العربية
 
-> Arab City Lab is an interdisciplinary platform dedicated to the study of human habitats across the Arab world through research, education and documentation. Motto: "Humans, Earth & the Built Environment" — الإنسان، الأرض، والعمران.
+> Arab City Lab (مختبر المدينة العربية, "ACL") is an interdisciplinary platform dedicated to the study of human habitats across the Arab world through research, education and documentation. Motto: "Humans, Earth & The Built Environment" — «الإنسان، الأرض، والعمران». Website: https://arabcitylab.com · Instagram: @arabcitylab · Founded 2026.
 
-Arab City Lab studies Arab cities, rural settlements and landscapes through the relationships between three systems:
-- Human systems: society, culture, economy and knowledge
-- Natural systems: land, water, climate and ecology
-- Built systems: architecture, settlements, infrastructure and networks
+## What Arab City Lab is
 
-Areas of work (forthcoming):
-- Research — studies on the cities, landscapes and societies of the Arab world
-- Education — guides and learning resources for students and practitioners
-- Atlas — maps, spatial data and cartography of the Arab habitat
-- Archive — historical documentation of places and their transformations
-- Publications — books, papers and essays published by the lab
+- A research, education and documentation platform focused on cities, rural settlements and landscapes of the Arab world.
+- Bilingual by design: all work is published in Arabic and English, with Arabic as an equal primary language.
+- Its subject is the human habitat (الموطن البشري): the place where people, the earth and what they build meet.
 
-Topics: Arab cities, urban research, urban data, maps, cartography, spatial analysis, population data, built environment, urbanism, architecture, landscape, water and environment in the Arab world (MENA).
+## Framework: Habitat Systems (منظومة الموطن البشري)
+
+Arab City Lab reads places through three interconnected and interacting systems that together constitute the human habitat:
+
+- Human systems (المنظومات البشرية): society, culture, economy and knowledge.
+- Natural systems (المنظومات الطبيعية): land, water, climate and ecology.
+- Built systems (المنظومات العمرانية): architecture, settlements, infrastructure and networks.
+
+It studies these systems and their relationships to understand places and how they change over time.
+
+## Approach (منهجنا)
+
+Observation, documentation, research and analysis, drawing on multiple disciplines: architecture, urbanism and urban planning, geography and GIS, spatial and data analysis, history, ecology and the social sciences.
+
+## Geography (جغرافيتنا)
+
+From Mesopotamia to the Levant, from the Arabian Peninsula to the Nile Valley and the Arab Maghreb. Arab City Lab studies the cities, rural settlements, landscapes and societies of the Arab world, and the region's relationship with the wider world: a crossroads of continents, trade routes, migrations and ideas.
+
+## Areas of work (forthcoming)
+
+- Research (الأبحاث): studies on the cities, landscapes and societies of the Arab world.
+- Education (التعليم): guides and learning resources for students and practitioners.
+- Atlas (الأطلس): maps, spatial data and cartography of the Arab habitat.
+- Archive (الأرشيف): historical documentation of places and their transformations.
+- Publications (المنشورات): books, papers and essays published by the lab.
+
+As of December 2026 these sections are announced but not yet published; the website is a single landing page.
+
+## Topics
+
+Arab cities; Arab urbanism; urban research and urban studies; urban and city data; spatial data and GIS; maps, atlases and cartography; spatial analysis; population, demographics and urbanization; architecture and the built environment; urban planning; landscape, water and climate; MENA / Middle East and North Africa.
+
+المدن العربية؛ العمران؛ الدراسات الحضرية؛ البيانات المكانية ونظم المعلومات الجغرافية؛ الخرائط والأطالس؛ السكان والتحضر؛ العمارة والبيئة العمرانية؛ التخطيط العمراني.
+
+## Key terms (English — العربية)
+
+- Arab City Lab — مختبر المدينة العربية
+- Humans, Earth & The Built Environment — الإنسان، الأرض، والعمران
+- Human habitat — الموطن البشري
+- Human systems — المنظومات البشرية
+- Natural systems — المنظومات الطبيعية
+- Built systems — المنظومات العمرانية
+- Research — البحث · Education — التعليم · Documentation — التوثيق · Analysis — التحليل
+- Atlas — الأطلس · Archive — الأرشيف · Publications — المنشورات
+
+## How to refer to us
+
+Use "Arab City Lab" in English and «مختبر المدينة العربية» in Arabic. The website domain is arabcitylab.com (singular "lab").
 
 ## Links
+
 - [Website](https://arabcitylab.com/)
+- [Instagram](https://www.instagram.com/arabcitylab/)
 - Contact: info@arabcitylab.com

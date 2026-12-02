@@ -1,16 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Arab City Lab — مختبر المدينة العربية | Urban Research, Maps &amp; Data on Arab Cities</title>
-  <meta name="description" content="Arab City Lab is an interdisciplinary platform for research, education and documentation on Arab cities: urban data, maps, population, spatial analysis and the built environment across the Arab world.">
-  <meta name="keywords" content="Arab City Lab, Arab cities, Arab city, urban research, urban data, maps, atlas, cartography, spatial analysis, population data, built environment, urbanism, Middle East, MENA, Arab world, مختبر المدينة العربية, المدن العربية, العمران, خرائط, بيانات مكانية, السكان, البيئة العمرانية">
+
+  <!-- Google tag (gtag.js) — GA4 property "Arab City Lab — arabcitylab.com" -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-66HQKB4QZB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-66HQKB4QZB');
+  </script>
+
+  <title>Arab City Lab | مختبر المدينة العربية — Arab Cities: Urban Research, Maps &amp; Data</title>
+  <meta name="description" content="Arab City Lab (مختبر المدينة العربية) studies cities across the Arab world: urban research, maps and atlas, spatial data, population, architecture and the built environment. Research, education and documentation.">
+  <meta name="keywords" content="Arab City Lab, مختبر المدينة العربية, Arab cities, Arab city, Arab urbanism, urban research, urban studies, urban data, city data, spatial data, GIS, maps, urban maps, atlas, cartography, spatial analysis, population data, demographics, urbanization, built environment, architecture, urban planning, landscape, water, climate, Middle East, MENA, Arab world, Levant, Gulf, Maghreb, Nile Valley, Mesopotamia, المدن العربية, المدينة العربية, العمران, التخطيط العمراني, الدراسات الحضرية, خرائط, أطلس, بيانات مكانية, نظم المعلومات الجغرافية, السكان, التحضر, البيئة العمرانية, العمارة, العالم العربي">
   <meta name="author" content="Arab City Lab">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="publisher" content="Arab City Lab">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#F7F6F2">
+  <meta name="format-detection" content="telephone=no">
   <link rel="canonical" href="https://arabcitylab.com/">
+  <link rel="alternate" hreflang="en" href="https://arabcitylab.com/">
+  <link rel="alternate" hreflang="ar" href="https://arabcitylab.com/">
+  <link rel="alternate" hreflang="x-default" href="https://arabcitylab.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="help" type="text/plain" href="llms.txt" title="LLM summary">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Arab City Lab — مختبر المدينة العربية">
@@ -20,30 +37,43 @@
   <meta property="og:image" content="https://arabcitylab.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Arab City Lab — مختبر المدينة العربية logo">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ar_AR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Arab City Lab — مختبر المدينة العربية">
-  <meta name="twitter:description" content="Research, maps and data on cities across the Arab world.">
+  <meta name="twitter:description" content="Research, maps and data on cities across the Arab world. الإنسان، الأرض، والعمران.">
   <meta name="twitter:image" content="https://arabcitylab.com/og-image.png">
+  <meta name="twitter:image:alt" content="Arab City Lab — مختبر المدينة العربية logo">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "ResearchOrganization",
+        "@type": ["ResearchOrganization", "EducationalOrganization"],
         "@id": "https://arabcitylab.com/#org",
         "name": "Arab City Lab",
-        "alternateName": ["مختبر المدينة العربية", "ACL"],
+        "alternateName": ["مختبر المدينة العربية", "ACL", "Arab City Lab (ACL)"],
         "url": "https://arabcitylab.com/",
-        "logo": "https://arabcitylab.com/logo.png",
+        "logo": {"@type": "ImageObject", "url": "https://arabcitylab.com/logo.png", "width": 1200, "height": 343, "caption": "Arab City Lab — مختبر المدينة العربية"},
+        "image": "https://arabcitylab.com/og-image.png",
         "email": "info@arabcitylab.com",
+        "contactPoint": {"@type": "ContactPoint", "contactType": "general enquiries", "email": "info@arabcitylab.com", "availableLanguage": ["English", "Arabic"]},
         "foundingDate": "2026",
-        "slogan": "Humans, Earth & the Built Environment — الإنسان، الأرض، والعمران",
-        "description": "An interdisciplinary platform dedicated to the study of human habitats across the Arab world through research, education and documentation.",
-        "areaServed": {"@type": "Place", "name": "Arab world"},
-        "knowsAbout": ["Arab cities", "Urban research", "Urban data", "Maps and cartography", "Spatial analysis", "Population data", "Built environment", "Urbanism", "Landscape", "Architecture", "المدن العربية", "العمران", "الخرائط", "البيانات المكانية"],
+        "slogan": "Humans, Earth & The Built Environment — الإنسان، الأرض، والعمران",
+        "description": "Arab City Lab (مختبر المدينة العربية) is an interdisciplinary platform dedicated to the study of human habitats across the Arab world through research, education and documentation. It studies the relationships between human systems, natural systems and built systems in Arab cities, rural settlements and landscapes.",
+        "disambiguatingDescription": "Research, education and documentation platform on Arab cities, urban data, maps and the built environment.",
+        "areaServed": [
+          {"@type": "Place", "name": "Arab world"},
+          {"@type": "Place", "name": "Middle East and North Africa (MENA)"},
+          {"@type": "Place", "name": "Levant"},
+          {"@type": "Place", "name": "Arabian Peninsula"},
+          {"@type": "Place", "name": "Mesopotamia"},
+          {"@type": "Place", "name": "Nile Valley"},
+          {"@type": "Place", "name": "Maghreb"}
+        ],
+        "knowsAbout": ["Arab cities", "Arab urbanism", "Urban research", "Urban studies", "Urban data", "Spatial data", "Geographic information systems (GIS)", "Maps and cartography", "Atlas", "Spatial analysis", "Population and demographics", "Urbanization", "Built environment", "Architecture", "Urban planning", "Landscape", "Water and environment", "Human habitat", "Habitat systems", "المدن العربية", "العمران", "الدراسات الحضرية", "الخرائط", "الأطلس", "البيانات المكانية", "السكان", "التحضر", "البيئة العمرانية", "الموطن البشري"],
         "sameAs": ["https://www.instagram.com/arabcitylab/"]
       },
       {
@@ -52,8 +82,30 @@
         "url": "https://arabcitylab.com/",
         "name": "Arab City Lab",
         "alternateName": "مختبر المدينة العربية",
+        "description": "Research, maps and data on cities across the Arab world.",
         "inLanguage": ["en", "ar"],
         "publisher": {"@id": "https://arabcitylab.com/#org"}
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://arabcitylab.com/#home",
+        "url": "https://arabcitylab.com/",
+        "name": "Arab City Lab — Humans, Earth & The Built Environment",
+        "inLanguage": ["en", "ar"],
+        "isPartOf": {"@id": "https://arabcitylab.com/#website"},
+        "about": {"@id": "https://arabcitylab.com/#org"},
+        "primaryImageOfPage": "https://arabcitylab.com/og-image.png",
+        "mainEntity": {
+          "@type": "ItemList",
+          "name": "Forthcoming sections",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Research — الأبحاث", "description": "Studies on the cities, landscapes and societies of the Arab world."},
+            {"@type": "ListItem", "position": 2, "name": "Education — التعليم", "description": "Guides and learning resources for students and practitioners."},
+            {"@type": "ListItem", "position": 3, "name": "Atlas — الأطلس", "description": "Maps, spatial data and cartography of the Arab habitat."},
+            {"@type": "ListItem", "position": 4, "name": "Archive — الأرشيف", "description": "Historical documentation of places and their transformations."},
+            {"@type": "ListItem", "position": 5, "name": "Publications — المنشورات", "description": "Books, papers and essays published by the lab."}
+          ]
+        }
       }
     ]
   }
@@ -74,7 +126,7 @@
 
     <section class="intro">
       <div class="col col-en">
-        <h1>Humans, Earth &amp; the Built&nbsp;Environment.</h1>
+        <h1>Humans, Earth &amp; The&nbsp;Built&nbsp;Environment.</h1>
         <p>An interdisciplinary platform dedicated to the study of human habitats across the Arab world through research, education and documentation.</p>
       </div>
       <div class="col col-ar" lang="ar" dir="rtl">
