@@ -1,0 +1,21 @@
+# Arab City Lab — مختبر المدينة العربية
+
+> Arab City Lab is an interdisciplinary platform dedicated to the study of human habitats across the Arab world through research, education and documentation. Motto: "Humans, Land & the Built Environment" — الإنسان، والأرض، والعمران.
+
+Arab City Lab studies Arab cities, rural settlements and landscapes through the relationships between three systems:
+- Human systems: society, culture, economy and knowledge
+- Natural systems: land, water, climate and ecology
+- Built systems: architecture, settlements, infrastructure and networks
+
+Areas of work (forthcoming):
+- Research — studies on the cities, landscapes and societies of the Arab world
+- Education — guides and learning resources for students and practitioners
+- Atlas — maps, spatial data and cartography of the Arab habitat
+- Archive — historical documentation of places and their transformations
+- Publications — books, papers and essays published by the lab
+
+Topics: Arab cities, urban research, urban data, maps, cartography, spatial analysis, population data, built environment, urbanism, architecture, landscape, water and environment in the Arab world (MENA).
+
+## Links
+- [Website](https://arabcitylabs.com/)
+- Contact: info@arabcitylabs.com
