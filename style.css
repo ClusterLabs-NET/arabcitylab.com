@@ -138,7 +138,8 @@ summary:focus-visible { outline: none; }
 
 .links { display: flex; flex-direction: column; gap: 2px; align-items: flex-end; }
 
-.footer a { color: var(--black); text-decoration: none; }
+.footer a { color: var(--black); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
+.arr { width: 9px; height: 9px; flex: none; }
 .footer a:hover, .footer a:focus-visible { color: var(--blue); }
 
 .footer small { align-self: end; color: var(--grey); font-size: 12px; }
