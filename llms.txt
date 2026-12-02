@@ -59,6 +59,10 @@ Urban research; Urban analysis; Urban studies; Urban planning; Urban design; Urb
 - Research — البحث · Education — التعليم · Documentation — التوثيق · Analysis — التحليل
 - Atlas — الأطلس · Archive — الأرشيف · Publications — المنشورات
 
+## Organisation
+
+Arab City Lab is an initiative of Cluster Labs (https://www.clusterlabs.net/), a spatial analytics and urban intelligence studio. Arab City Lab operates as an independent research, education and documentation platform.
+
 ## How to refer to us
 
 Use "Arab City Lab" in English and «مختبر المدينة العربية» in Arabic. The website domain is arabcitylab.com (singular "lab").
